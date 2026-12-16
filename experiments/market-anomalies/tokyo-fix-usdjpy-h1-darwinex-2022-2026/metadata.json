@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "tokyo-fix-usdjpy-h1-darwinex-2022-2026",
+  "strategy_name": "ForexLAB TokyoFix (USDJPY)",
+  "category": "market-anomalies",
+  "platform": "MT5",
+  "terminal_build": 6410,
+  "hypothesis": "A short USDJPY position opened near the Tokyo fixing may have a repeatable intraday effect after transaction costs.",
+  "logic": "Short USDJPY at most once per Tokyo date during 00:55 to 01:10 UTC. Eligible dates are the 5th, 10th, 15th, 20th, 25th, 30th and last calendar day of each Tokyo month. Skip Saturday and Sunday without rescheduling. The settings use a 15-pip stop, a 2-pip entry spread ceiling and a scheduled exit at or after 02:00 UTC.",
+  "symbol": "USDJPY_TDS",
+  "timeframe": "H1",
+  "timezone": "The supplied methodology describes server time UTC+02:00 or UTC+03:00 on the US DST schedule. Normalized trade timestamps use that convention.",
+  "data_source": "MT5 HTML report for the USDJPY_TDS custom symbol. The filename attributes the ticks to Darwinex. The report identifies RannForex-Server build 6410 and displays 99% real ticks. Raw ticks and the symbol import settings were not supplied.",
+  "parameters": {
+    "InpEnableTrading": "true",
+    "InpMagic": "29001",
+    "InpComment": "ForexLAB TF",
+    "InpSlippagePoints": "10",
+    "InpEntryStartSec": "3300",
+    "InpEntryEndSec": "4200",
+    "InpExitSec": "7200",
+    "InpServerOffsetMin": "-1000",
+    "InpMaxSpreadPips": "2.0",
+    "InpPipPoints": "10",
+    "InpSlPips": "15.0",
+    "InpRiskPercent": "0.5",
+    "InpMaxLot": "1.0",
+    "InpMaxMarginPercent": "30.0",
+    "InpVerbose": "false"
+  },
+  "costs": {
+    "spread": "The tested entry ceiling was 2.0 pips. The underlying bid and ask quotes were not supplied.",
+    "commission": "USD 0.00 across the supplied deals.",
+    "swap": "USD 0.00 across the supplied deals.",
+    "execution": "This report matches the +401.28 USD run that the accompanying notes identify as fixed 200 ms delay. The HTML does not show the delay value. The recorded order deviation input is 10 points."
+  },
+  "currency": "USD",
+  "limitations": [
+    "The supplied HTML verifies the reported figures, but the test has not been independently rerun.",
+    "The supplied report covers an already reviewed period. No out-of-sample run was supplied.",
+    "All 264 entries were short and occurred before 01:00 UTC under the documented server offset.",
+    "The report models zero commission and swap and is not a live execution record.",
+    "The exact tick data, custom-symbol import settings and separate 10 ms tester report were not supplied.",
+    "The original preset disables demo or live trading. The historical HTML shows the master input enabled.",
+    "No numeric equity series was supplied. Closed deal balance is not equity."
+  ],
+  "conclusions": "The supplied run records 264 closed trades and USD 401.28 in net profit. Commission and swap were both zero in the deal rows. This is a single historical short-only result. It does not establish an effect relative to a matched short-only baseline or a positive result on unseen data.",
+  "source": {
+    "owner": "ForexLAB, as credited in the supplied license",
+    "revision": "1.10, source SHA-256 05266f84bb765958fd08c679463c5d191ed9ad5dbaca36c063888c23e2b936a6",
+    "license": "MIT"
+  },
+  "package_sha256": "bf997745609e8b5c169ac65d1d6cad197ab66d7db1bd8a4e62aaa00ce2d742fe",
+  "runs": [
+    {
+      "id": "supplied-historical-run",
+      "partition": "unsplit",
+      "start": "2022-01-01",
+      "end": "2026-11-12",
+      "tick_model": "real-ticks",
+      "report_sha256": "586a2fb26a97ec5d5d138d4a8c72173ef6d01381b27df2875656b49b52968b48",
+      "metrics": {
+        "net_profit": 401.28,
+        "max_balance_drawdown_pct": 6.92,
+        "max_equity_drawdown_pct": 7.44,
+        "profit_factor": 1.77,
+        "total_trades": 264
+      }
+    }
+  ]
+}

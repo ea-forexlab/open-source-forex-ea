@@ -1,0 +1,21 @@
+{
+  "provenance": "Inputs recorded in the supplied Strategy Tester HTML",
+  "inputs": {
+    "InpEnableTrading": "true",
+    "InpMagic": "29001",
+    "InpComment": "ForexLAB TF",
+    "InpSlippagePoints": "10",
+    "InpEntryStartSec": "3300",
+    "InpEntryEndSec": "4200",
+    "InpExitSec": "7200",
+    "InpServerOffsetMin": "-1000",
+    "InpMaxSpreadPips": "2.0",
+    "InpPipPoints": "10",
+    "InpSlPips": "15.0",
+    "InpRiskPercent": "0.5",
+    "InpMaxLot": "1.0",
+    "InpMaxMarginPercent": "30.0",
+    "InpVerbose": "false"
+  },
+  "master_switch_in_supplied_preset": "false"
+}

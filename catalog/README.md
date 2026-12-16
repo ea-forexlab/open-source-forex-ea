@@ -1,7 +1,7 @@
 # Research catalog
 
-The catalog is empty. Approved experiments will appear here with the platform, research category and a link to the experiment record.
+| Experiment | Platform | Category |
+| --- | --- | --- |
+| [ForexLAB TokyoFix \(USDJPY\)](../experiments/market-anomalies/tokyo-fix-usdjpy-h1-darwinex-2022-2026/README.md) | MT5 | market-anomalies |
 
-Planned categories include classical strategies, market anomalies, strategy robustness, parameter stability, out-of-sample testing, trading costs, AI-generated strategies, backtesting accuracy and failed experiments.
-
-The [machine-readable catalog](index.json) lists the same records.
+See the [research methodology](../docs/methodology.md) and [catalog data](index.json).

@@ -1,0 +1,23 @@
+; ForexLAB TokyoFix USDJPY - default preset
+; Live/demo trading stays disabled until InpEnableTrading is switched to true.
+;
+S1====== ForexLAB: general =====
+InpEnableTrading=false||false||0||true||N
+InpMagic=29001||29001||1||290010||N
+InpComment=ForexLAB TF
+InpSlippagePoints=10||10||1||100||N
+S2====== ForexLAB: schedule (UTC) =====
+InpEntryStartSec=3300||3300||1||33000||N
+InpEntryEndSec=4200||4200||1||42000||N
+InpExitSec=7200||7200||1||72000||N
+InpServerOffsetMin=-1000||-1000||1||-10000||N
+S3====== ForexLAB: filters =====
+InpMaxSpreadPips=2.0||2.0||0.200000||20.000000||N
+InpPipPoints=10||10||1||100||N
+S4====== ForexLAB: risk =====
+InpSlPips=15.0||15.0||1.500000||150.000000||N
+InpRiskPercent=0.5||0.5||0.050000||5.000000||N
+InpMaxLot=1.0||1.0||0.100000||10.000000||N
+InpMaxMarginPercent=30.0||30.0||3.000000||300.000000||N
+S5====== ForexLAB: misc =====
+InpVerbose=false||false||0||true||N

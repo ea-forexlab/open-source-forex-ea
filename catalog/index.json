@@ -1,4 +1,12 @@
 {
   "schema_version": 1,
-  "experiments": []
+  "experiments": [
+    {
+      "id": "tokyo-fix-usdjpy-h1-darwinex-2022-2026",
+      "title": "ForexLAB TokyoFix (USDJPY)",
+      "platform": "MT5",
+      "category": "market-anomalies",
+      "path": "experiments/market-anomalies/tokyo-fix-usdjpy-h1-darwinex-2022-2026/README.md"
+    }
+  ]
 }
