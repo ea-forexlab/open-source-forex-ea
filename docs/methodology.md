@@ -1,0 +1,11 @@
+# Research methodology
+
+1. State a falsifiable hypothesis and the baseline comparison. Record the experiment identifier, entry and exit rules, leverage or exposure assumptions, and criteria for evaluating the hypothesis before optimization where possible.
+2. Identify the terminal build, broker symbol, timeframe, quote precision, session schedule, timestamp convention, sample boundary and data provider. For an MT5 real-tick test, record **Every tick based on real ticks**, coverage gaps, modelling limitations, and the evidence for describing the run as real-tick. Distinguish this from generated ticks, OHLC and open-price modes.
+3. Record the input file and hash, initial deposit and currency, spread model, commission per side or per round trip, financing or swap assumptions, slippage or execution model, and any broker-specific trading or account constraints. Record unknowns explicitly.
+4. Use the development sample for tuning. Preserve an unconsulted out-of-sample period where possible. Record any reuse, leakage, selection effects, sensitivity to parameter changes, and costs in the results. A single favorable run is insufficient evidence of robustness.
+5. Preserve the original test report and the source revision privately. Document net profit and total trades when the report supports them. Distinguish balance from equity drawdown, and report the currency and units. Use only supplied equity samples for an equity chart.
+6. Discuss limitations and failed replications alongside favorable observations. State whether the experiment provides evidence for the stated hypothesis, and identify alternative explanations. Label backtests as simulations and omit profit or robustness claims that the supplied evidence cannot support.
+7. Verify source ownership, redistribution rights, third-party dependencies and the final file list. The maintainer approves each package before publication. Keep third-party tick data with its provider unless separate redistribution rights and owner approval are documented.
+
+For further reading, see the [EA ForexLab testing methodology](https://ea-forexlab.com/principles_testing_algorithms/?utm_source=github&utm_medium=referral&utm_campaign=open_research&utm_content=research_methodology) and the [MetaTrader 5 Strategy Tester documentation](https://www.metatrader5.com/en/terminal/help/algotrading/testing).

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite this repository at the revision used. Cite individual experiment records when available."
+title: "EA ForexLab Open Research"
+type: software
+authors:
+  - name: "EA ForexLab"
+repository-code: "https://github.com/ea-forexlab/open-source-forex-ea"
+url: "https://ea-forexlab.com/"
