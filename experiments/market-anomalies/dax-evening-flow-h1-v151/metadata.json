@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "dax-evening-flow-h1-v151",
+  "strategy_name": "ForexLAB DAX Evening Flow v1.51",
+  "category": "market-anomalies",
+  "platform": "MT5",
+  "terminal_build": 6410,
+  "symbol": "DAX40",
+  "timeframe": "H1",
+  "timezone": "Broker server time. UTC offset and daylight saving conversion are not independently established.",
+  "hypothesis": "Evening activity and directional-flow filters may affect the distribution of long signals on the DAX.",
+  "logic": "Evaluates the completed H1 candle for a long entry using trend extension, tick activity and directional flow. Uses ATR-based exits and a scheduled liquidation request.",
+  "data_source": "Two USD-denominated RannForex MT5 reports supply the run metadata. A separate EUR-denominated report is summarized in the README. The reports indicate 99% real ticks.",
+  "parameters": {
+    "current_source": "1.51",
+    "c01_report_version": "1.40",
+    "absolute_report_version": "1.50",
+    "h02_report_version": "1.50",
+    "c01_report_preset": "C01_relative_baseline.set",
+    "absolute_report_matching_parameters": "ForexLAB_DAX_Evening_Flow_v151_Historical_HighPF.set",
+    "h02_report_preset": "H02_activity_flow.set"
+  },
+  "costs": {
+    "spread": "Historical spread series not independently reproduced.",
+    "commission": "The package's CSV summaries describe a different set of runs, so commission totals are unverified here.",
+    "swap": "Swap totals have not been independently reconciled against the attached HTML files.",
+    "execution": "Historical tester fills. No independent execution or forward test."
+  },
+  "currency": "USD",
+  "limitations": [
+    "The downloadable source is v1.51. All historical results are from v1.40 or v1.50, as identified in the supplied research notes.",
+    "v1.51 was compiled but has not been backtested or run against a live account for this publication.",
+    "The attached runs use one broker and two account currencies. The results are presented in their reported currency.",
+    "The package's CSV comparison describes different test dates and values. The publication uses the attached HTML exports.",
+    "No independent feed, forward test or out-of-sample segment is available.",
+    "H03 is an optimization preset. No backtest performance is reported for it."
+  ],
+  "conclusions": "The historical variants show different trade frequencies and drawdowns. These observations describe only the supplied historical runs.",
+  "source": {
+    "owner": "ForexLAB",
+    "revision": "v1.51, SHA-256 5b224757522f647da863d31b53207a47324707b04c7d2ef84b73ab8acb7a8dd2",
+    "license": "MIT"
+  },
+  "package_sha256": "bd80afc75fd2f3b639d43fb6521ff84f67f4d9eecd284080521471d8fdf0d939",
+  "runs": [
+    {
+      "id": "c01",
+      "partition": "unsplit",
+      "start": "2020-01-01",
+      "end": "2026-11-19",
+      "tick_model": "real-ticks",
+      "report_sha256": "4ed1b2c5c50d92a85342d27b655207f933cbf1c329f1852cee9e3aea9c03c040",
+      "metrics": {
+        "net_profit": 5966.66,
+        "max_balance_drawdown_pct": 5.33,
+        "max_equity_drawdown_pct": 5.6,
+        "profit_factor": 1.61,
+        "total_trades": 556
+      }
+    },
+    {
+      "id": "h02",
+      "partition": "unsplit",
+      "start": "2020-01-01",
+      "end": "2026-11-19",
+      "tick_model": "real-ticks",
+      "report_sha256": "ca1b7bae9506d0030e585254b72e1e2bbe978f8a8e9d2000b685ed43ae3d464c",
+      "metrics": {
+        "net_profit": 5649.27,
+        "max_balance_drawdown_pct": 7.14,
+        "max_equity_drawdown_pct": 7.68,
+        "profit_factor": 1.65,
+        "total_trades": 473
+      }
+    }
+  ]
+}
