@@ -2,6 +2,13 @@
   "schema_version": 1,
   "experiments": [
     {
+      "id": "dax-evening-flow-h1-v151",
+      "title": "ForexLAB DAX Evening Flow v1.51",
+      "platform": "MT5",
+      "category": "market-anomalies",
+      "path": "experiments/market-anomalies/dax-evening-flow-h1-v151/README.md"
+    },
+    {
       "id": "tokyo-fix-usdjpy-h1-darwinex-2022-2026",
       "title": "ForexLAB TokyoFix (USDJPY)",
       "platform": "MT5",
